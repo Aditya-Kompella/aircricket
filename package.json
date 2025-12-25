@@ -1,0 +1,32 @@
+{
+  "name": "aircricket",
+  "version": "1.0.0",
+  "description": "live cricket tracking and website for cricket enthusiasts",
+  "keywords": [
+    "aircricket",
+    "airupdates"
+  ],
+  "homepage": "https://github.com/Aditya-Kompella/aircricket#readme",
+  "bugs": {
+    "url": "https://github.com/Aditya-Kompella/aircricket/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Aditya-Kompella/aircricket.git"
+  },
+  "license": "ISC",
+  "author": "Aditya Kompella, Rajesh Pal",
+  "type": "module",
+  "main": "app.js",
+  "scripts": {
+    "test": "npm run test",
+    "dev": "nodemon src/app.js"
+  },
+  "dependencies": {
+    "bcrypt": "^6.0.0",
+    "cors": "^2.8.5",
+    "dotenv": "^17.2.3",
+    "express": "^5.2.1",
+    "mongoose": "^9.0.2"
+  }
+}
